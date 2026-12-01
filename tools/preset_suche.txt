@@ -1,0 +1,19 @@
+Preset 1: Median 2.11 min, 90. Perzentil 6.19 min
+Preset 2: Median 3.52 min, 90. Perzentil 8.93 min
+Preset 3: Median 4.05 min, 90. Perzentil 6.48 min
+Preset 5: Median 2.83 min, 90. Perzentil 9.41 min
+Preset 6: Median 8.89 min, 90. Perzentil 27.04 min
+gefunden 1: {'seed': 4, 'nummer': 14}
+gefunden 2: {'seed': 4, 'nummer': 14}
+gefunden 3: {'seed': 2}
+gefunden 4: {'seed': 2}
+gefunden 5: {'seed': 1, 'gruppe': 'kai1', 'nummer': 13}
+gefunden 6: {'seed': 2, 'nummer': 39}
+gefunden 7: {'seed': 1}
+Preset 1 „Ein Auftrag kürzer, ein Abgang später“: Seed 4, Nummer 14, Gruppe eil: spätere n-te Abgänge 2 (größte 2.39 min), spätere Aufträge 4 (größte 3.66 min), frühere n-te Abgänge 63, Blockierungen 0, Kriterium True
+Preset 2 „Gleiche Zahlen, andere Zuordnung“: Seed 4, Nummer 14, Gruppe eil: spätere n-te Abgänge 0 (größte 0.00 min), spätere Aufträge 6 (größte 3.66 min), frühere n-te Abgänge 65, Blockierungen 0, Kriterium True
+Preset 3 „Zwei Kräne: Zahl gehört zum Kran“: Seed 2, Nummer 14, Gruppe kran1: spätere n-te Abgänge 30 (größte 4.39 min), spätere Aufträge 34 (größte 4.39 min), frühere n-te Abgänge 116, Blockierungen 0, Kriterium True
+Preset 4 „Zwei Kräne: Zahl gehört zum Auftrag“: Seed 2, Nummer 14, Gruppe alle: spätere n-te Abgänge 0 (größte 0.00 min), spätere Aufträge 0 (größte 0.00 min), frühere n-te Abgänge 150, Blockierungen 0, Kriterium True
+Preset 5 „Kürzere Schlange wählt anders“: Seed 1, Nummer 13, Gruppe kai1: spätere n-te Abgänge 7 (größte 4.85 min), spätere Aufträge 16 (größte 12.06 min), frühere n-te Abgänge 117, Blockierungen 0, Kriterium True
+Preset 6 „Voll: frühere Ankunft, späterer Abgang“: Seed 2, Nummer 39, Gruppe eil: spätere n-te Abgänge 34 (größte 11.13 min), spätere Aufträge 4 (größte 1.26 min), frühere n-te Abgänge 44, Blockierungen 0, Kriterium True
+Preset 7 „Das Gate blockiert, und trotzdem nie“: Seed 1, Nummer 14, Gruppe eil: spätere n-te Abgänge 0 (größte 0.00 min), spätere Aufträge 0 (größte 0.00 min), frühere n-te Abgänge 150, Blockierungen 44, Kriterium True

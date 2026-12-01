@@ -1,0 +1,1150 @@
+{
+ "meta": {
+  "paare": 2000,
+  "paar_seed_start": 1000000,
+  "ereignisse": 300,
+  "mittel_paare": 4000,
+  "gleichstand_saetze": 200,
+  "gleichstand_ereignisse": 200
+ },
+ "tabelle": [
+  {
+   "modell": "A",
+   "name": "Zwei Stationen in Reihe, die zweite blockiert die erste (Beispiel 3.6)",
+   "tiefe": 14,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "B",
+   "name": "Station mit zwei Plätzen, volle Station verliert die Ankunft (Beispiel 3.7)",
+   "tiefe": 16,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 29.35,
+     "uhr": 45.05,
+     "alle": 55.4
+    },
+    "ereignis": {
+     "eine": 29.35,
+     "uhr": 45.05,
+     "alle": 55.4
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "C",
+   "name": "Station mit zwei Plätzen, volle Station hält die Zufahrt an (Beispiel 3.7)",
+   "tiefe": 16,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "c_bewiesen": true,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "D",
+   "name": "Ring aus drei Stationen mit einem bevorrechtigten Auftrag (Beispiel 3.8)",
+   "tiefe": 14,
+   "m_verletzt": false,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": null
+  },
+  {
+   "modell": "E",
+   "name": "Zwei Zubringer; frei wird zuerst, wer zuerst blockiert war",
+   "tiefe": 14,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 17.85,
+     "uhr": 28.1,
+     "alle": 0.1
+    },
+    "ereignis": {
+     "eine": 35.15,
+     "uhr": 74.8,
+     "alle": 21.55
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": null
+  },
+  {
+   "modell": "F",
+   "name": "Zwei Zubringer; Zubringer 1 hat Vorrang",
+   "tiefe": 14,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 16.75,
+     "uhr": 25.15,
+     "alle": 0.1
+    },
+    "ereignis": {
+     "eine": 32.4,
+     "uhr": 78.1,
+     "alle": 25.95
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": null
+  },
+  {
+   "modell": "G",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr je Klasse",
+   "tiefe": 11,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 22.15,
+     "uhr": 77.0,
+     "alle": 65.5
+    },
+    "ereignis": {
+     "eine": 29.6,
+     "uhr": 97.7,
+     "alle": 95.6
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 87.2,
+     "uhr": 71.15,
+     "alle": 53.15
+    },
+    "ereignis": {
+     "eine": 92.4,
+     "uhr": 100.0,
+     "alle": 90.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "H",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr für alle (n-te Bedienung)",
+   "tiefe": 14,
+   "m_verletzt": false,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "I",
+   "name": "Eine Schlange, zwei Server, eine Bedienuhr je Server",
+   "tiefe": 14,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": false,
+   "bedienung": {
+    "system": {
+     "eine": 42.2,
+     "uhr": 100.0,
+     "alle": 100.0
+    },
+    "ereignis": {
+     "eine": 42.8,
+     "uhr": 100.0,
+     "alle": 100.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 16.2,
+     "uhr": 4.7,
+     "alle": 7.1
+    },
+    "ereignis": {
+     "eine": 19.55,
+     "uhr": 15.35,
+     "alle": 19.05
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "J",
+   "name": "Eine Station streng der Reihe nach, eine Bedienuhr je Klasse",
+   "tiefe": 11,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": false,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 94.35,
+     "uhr": 78.4,
+     "alle": 39.2
+    },
+    "ereignis": {
+     "eine": 97.75,
+     "uhr": 100.0,
+     "alle": 62.95
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  },
+  {
+   "modell": "K",
+   "name": "Fahrzeugumlauf zwischen einem Kaikran und einem Blockkran",
+   "tiefe": 16,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "c_bewiesen": true,
+   "faustregel": false,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": null
+  },
+  {
+   "modell": "L",
+   "name": "Zwei Kaikräne, ein Blockkran, Rückfahrt zum Kaikran mit weniger Fahrzeugen",
+   "tiefe": 14,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": false,
+   "bedienung": {
+    "system": {
+     "eine": 22.0,
+     "uhr": 20.45,
+     "alle": 0.15
+    },
+    "ereignis": {
+     "eine": 32.95,
+     "uhr": 79.45,
+     "alle": 11.75
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": null
+  },
+  {
+   "modell": "M",
+   "name": "Montage aus zwei Vorstufen mit endlichen Puffern",
+   "tiefe": 14,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "c_bewiesen": true,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "ereignis": {
+     "eine": 0.0,
+     "uhr": 0.0,
+     "alle": 0.0
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": null
+  },
+  {
+   "modell": "N",
+   "name": "Lu-Kumar-Netz ohne Unterbrechen (vier Stufen, zwei Maschinen)",
+   "tiefe": 10,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "c_bewiesen": false,
+   "faustregel": true,
+   "bedienung": {
+    "system": {
+     "eine": 14.7,
+     "uhr": 56.0,
+     "alle": 27.45
+    },
+    "ereignis": {
+     "eine": 25.7,
+     "uhr": 88.55,
+     "alle": 100.0
+    },
+    "abweichend": {
+     "eine": 99.05,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   },
+   "ankunft": {
+    "system": {
+     "eine": 61.9,
+     "uhr": 99.75,
+     "alle": 99.7
+    },
+    "ereignis": {
+     "eine": 67.35,
+     "uhr": 99.8,
+     "alle": 99.85
+    },
+    "abweichend": {
+     "eine": 100.0,
+     "uhr": 100.0,
+     "alle": 100.0
+    }
+   }
+  }
+ ],
+ "positivkontrolle": {
+  "A": {
+   "eine": 59.8,
+   "alle": 59.65
+  },
+  "C": {
+   "eine": 0.0,
+   "alle": 0.0
+  },
+  "D": {
+   "eine": 23.1,
+   "alle": 18.7
+  },
+  "H": {
+   "eine": 74.9,
+   "alle": 87.35
+  },
+  "K": {
+   "eine": 30.9,
+   "alle": 25.1
+  },
+  "M": {
+   "eine": 35.4,
+   "alle": 47.9
+  }
+ },
+ "mittel": [
+  {
+   "modell": "A",
+   "name": "Zwei Stationen in Reihe, die zweite blockiert die erste (Beispiel 3.6)",
+   "k": 55,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "b1",
+     "rel": -6.9346578118417,
+     "halbbreite": 0.12664626612877802,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "b2",
+     "rel": -9.044685695671175,
+     "halbbreite": 0.16479913893169088,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "b1 und b2",
+     "rel": -14.343931393859524,
+     "halbbreite": 0.25576053176543534,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "B",
+   "name": "Station mit zwei Plätzen, volle Station verliert die Ankunft (Beispiel 3.7)",
+   "k": 72,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab",
+     "rel": -14.093104490346343,
+     "halbbreite": 0.16825908653575777,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "C",
+   "name": "Station mit zwei Plätzen, volle Station hält die Zufahrt an (Beispiel 3.7)",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab",
+     "rel": -14.209107050050983,
+     "halbbreite": 0.06875234859549575,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "D",
+   "name": "Ring aus drei Stationen mit einem bevorrechtigten Auftrag (Beispiel 3.8)",
+   "k": 60,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "s0",
+     "rel": -9.184341298326467,
+     "halbbreite": 0.07409550090206149,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "s1",
+     "rel": -9.210453080829678,
+     "halbbreite": 0.07342263480031917,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "s2",
+     "rel": -8.434801255343558,
+     "halbbreite": 0.07273177390268262,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "s0 und s1 und s2",
+     "rel": -30.00045848598458,
+     "halbbreite": 0.07847824073591235,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "E",
+   "name": "Zwei Zubringer; frei wird zuerst, wer zuerst blockiert war",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "z1",
+     "rel": -6.186613109034082,
+     "halbbreite": 0.10903547105405977,
+     "paare_spaeter": 3.225
+    },
+    {
+     "uhr": "z2",
+     "rel": -6.199865717650224,
+     "halbbreite": 0.11063972411238157,
+     "paare_spaeter": 3.2
+    },
+    {
+     "uhr": "f",
+     "rel": -16.219390592482494,
+     "halbbreite": 0.12263988982890137,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "z1 und z2 und f",
+     "rel": -30.000818753662724,
+     "halbbreite": 0.07790938487700363,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "F",
+   "name": "Zwei Zubringer; Zubringer 1 hat Vorrang",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "z1",
+     "rel": -6.359969086261096,
+     "halbbreite": 0.11044779104594832,
+     "paare_spaeter": 3.325
+    },
+    {
+     "uhr": "z2",
+     "rel": -5.966785451042515,
+     "halbbreite": 0.10501971068901066,
+     "paare_spaeter": 2.875
+    },
+    {
+     "uhr": "f",
+     "rel": -16.150930387232272,
+     "halbbreite": 0.12956661703684627,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "z1 und z2 und f",
+     "rel": -30.00079469943847,
+     "halbbreite": 0.0777436162852403,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "G",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr je Klasse",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab_h",
+     "rel": -1.8850959265555567,
+     "halbbreite": 0.08003674251254338,
+     "paare_spaeter": 2.05
+    },
+    {
+     "uhr": "ab_l",
+     "rel": -1.59617496053491,
+     "halbbreite": 0.0720656692933211,
+     "paare_spaeter": 1.275
+    },
+    {
+     "uhr": "ab_h und ab_l",
+     "rel": -2.735020043820897,
+     "halbbreite": 0.10394233983530665,
+     "paare_spaeter": 0.625
+    }
+   ]
+  },
+  {
+   "modell": "H",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr für alle (n-te Bedienung)",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab",
+     "rel": -2.690134655606369,
+     "halbbreite": 0.10009481508431882,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "I",
+   "name": "Eine Schlange, zwei Server, eine Bedienuhr je Server",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "s1",
+     "rel": -1.2133024911170602,
+     "halbbreite": 0.07862942875299943,
+     "paare_spaeter": 31.775
+    },
+    {
+     "uhr": "s2",
+     "rel": -1.1395662234387633,
+     "halbbreite": 0.06849790389410913,
+     "paare_spaeter": 30.575
+    },
+    {
+     "uhr": "s1 und s2",
+     "rel": -1.6869331975747184,
+     "halbbreite": 0.07616676299602106,
+     "paare_spaeter": 23.0
+    }
+   ]
+  },
+  {
+   "modell": "J",
+   "name": "Eine Station streng der Reihe nach, eine Bedienuhr je Klasse",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab_1",
+     "rel": -1.7781533086696641,
+     "halbbreite": 0.0716120875209244,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "ab_2",
+     "rel": -1.784196194941097,
+     "halbbreite": 0.07237860864292685,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "ab_1 und ab_2",
+     "rel": -2.763468370694871,
+     "halbbreite": 0.10135342882370356,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "K",
+   "name": "Fahrzeugumlauf zwischen einem Kaikran und einem Blockkran",
+   "k": 90,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "bruecke",
+     "rel": -11.112901578057,
+     "halbbreite": 0.10624889825558662,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "block",
+     "rel": -13.970932083065312,
+     "halbbreite": 0.1184395555247524,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "bruecke und block",
+     "rel": -30.000504748031936,
+     "halbbreite": 0.07683493965841344,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "L",
+   "name": "Zwei Kaikräne, ein Blockkran, Rückfahrt zum Kaikran mit weniger Fahrzeugen",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "br1",
+     "rel": -10.273013125936068,
+     "halbbreite": 0.12217296795063175,
+     "paare_spaeter": 0.25
+    },
+    {
+     "uhr": "br2",
+     "rel": -9.344580292157577,
+     "halbbreite": 0.11854243597682948,
+     "paare_spaeter": 0.3
+    },
+    {
+     "uhr": "block",
+     "rel": -10.15264746454001,
+     "halbbreite": 0.10354677362465431,
+     "paare_spaeter": 0.025
+    },
+    {
+     "uhr": "br1 und br2 und block",
+     "rel": -30.000505823650006,
+     "halbbreite": 0.07561064551550592,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "M",
+   "name": "Montage aus zwei Vorstufen mit endlichen Puffern",
+   "k": 59,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "v1",
+     "rel": -7.473282881036537,
+     "halbbreite": 0.11292842342133252,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "v2",
+     "rel": -7.54280236688557,
+     "halbbreite": 0.1098937287746075,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "m",
+     "rel": -9.062280415665137,
+     "halbbreite": 0.08379363883748275,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "v1 und v2 und m",
+     "rel": -30.00046196979236,
+     "halbbreite": 0.08040085572550448,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "N",
+   "name": "Lu-Kumar-Netz ohne Unterbrechen (vier Stufen, zwei Maschinen)",
+   "k": 29,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "k1",
+     "rel": -0.385140082475384,
+     "halbbreite": 0.31526364194968653,
+     "paare_spaeter": 22.275
+    },
+    {
+     "uhr": "k2",
+     "rel": -18.146702859761366,
+     "halbbreite": 0.5788563062638268,
+     "paare_spaeter": 2.9
+    },
+    {
+     "uhr": "k3",
+     "rel": -0.24931897850794796,
+     "halbbreite": 0.21441741847005658,
+     "paare_spaeter": 13.325
+    },
+    {
+     "uhr": "k4",
+     "rel": -12.746279685600404,
+     "halbbreite": 0.4637515912978756,
+     "paare_spaeter": 4.0
+    },
+    {
+     "uhr": "k1 und k2 und k3 und k4",
+     "rel": -26.477845325474302,
+     "halbbreite": 0.6601173331308148,
+     "paare_spaeter": 0.15
+    }
+   ]
+  },
+  {
+   "modell": "G*",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr je Klasse",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab_h",
+     "rel": -1.8850666440897343,
+     "halbbreite": 0.08003592833206868,
+     "paare_spaeter": 2.05
+    },
+    {
+     "uhr": "ab_l",
+     "rel": -1.5961499354093063,
+     "halbbreite": 0.0720648949008794,
+     "paare_spaeter": 1.275
+    },
+    {
+     "uhr": "ab_h und ab_l",
+     "rel": -2.7349866007905668,
+     "halbbreite": 0.10394150117296103,
+     "paare_spaeter": 0.625
+    }
+   ]
+  },
+  {
+   "modell": "H*",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr für alle (n-te Bedienung)",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab",
+     "rel": -2.690101984736585,
+     "halbbreite": 0.10009392945777283,
+     "paare_spaeter": 0.0
+    }
+   ]
+  },
+  {
+   "modell": "I*",
+   "name": "Eine Schlange, zwei Server, eine Bedienuhr je Server",
+   "k": 88,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "s1",
+     "rel": -2.0335230372082576,
+     "halbbreite": 0.10584877199662228,
+     "paare_spaeter": 27.65
+    },
+    {
+     "uhr": "s2",
+     "rel": -1.9513615215646343,
+     "halbbreite": 0.0989099015866482,
+     "paare_spaeter": 26.65
+    },
+    {
+     "uhr": "s1 und s2",
+     "rel": -2.8047258028978903,
+     "halbbreite": 0.10681289921950315,
+     "paare_spaeter": 16.875
+    }
+   ]
+  },
+  {
+   "modell": "J*",
+   "name": "Eine Station streng der Reihe nach, eine Bedienuhr je Klasse",
+   "k": 89,
+   "paare": 4000,
+   "varianten": [
+    {
+     "uhr": "ab_1",
+     "rel": -1.7781259390400772,
+     "halbbreite": 0.07161121896549308,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "ab_2",
+     "rel": -1.7841688243486287,
+     "halbbreite": 0.0723777466052722,
+     "paare_spaeter": 0.0
+    },
+    {
+     "uhr": "ab_1 und ab_2",
+     "rel": -2.7634350026777543,
+     "halbbreite": 0.1013525370914993,
+     "paare_spaeter": 0.0
+    }
+   ]
+  }
+ ],
+ "gleichstaende": [
+  {
+   "modell": "A",
+   "name": "Zwei Stationen in Reihe, die zweite blockiert die erste (Beispiel 3.6)",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "zeiten": 0.0,
+   "zustaende": 0.0
+  },
+  {
+   "modell": "B",
+   "name": "Station mit zwei Plätzen, volle Station verliert die Ankunft (Beispiel 3.7)",
+   "rangfolgen": 2,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 100.0,
+   "zustaende": 100.0
+  },
+  {
+   "modell": "C",
+   "name": "Station mit zwei Plätzen, volle Station hält die Zufahrt an (Beispiel 3.7)",
+   "rangfolgen": 2,
+   "saetze": 200,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "zeiten": 0.0,
+   "zustaende": 0.0
+  },
+  {
+   "modell": "D",
+   "name": "Ring aus drei Stationen mit einem bevorrechtigten Auftrag (Beispiel 3.8)",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": false,
+   "c_verletzt": true,
+   "zeiten": 0.0,
+   "zustaende": 98.0
+  },
+  {
+   "modell": "E",
+   "name": "Zwei Zubringer; frei wird zuerst, wer zuerst blockiert war",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 100.0,
+   "zustaende": 100.0
+  },
+  {
+   "modell": "F",
+   "name": "Zwei Zubringer; Zubringer 1 hat Vorrang",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 100.0,
+   "zustaende": 100.0
+  },
+  {
+   "modell": "G",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr je Klasse",
+   "rangfolgen": 24,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 92.0,
+   "zustaende": 92.0
+  },
+  {
+   "modell": "H",
+   "name": "Ein Kran, Eil vor Standard, eine Bedienuhr für alle (n-te Bedienung)",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": false,
+   "c_verletzt": true,
+   "zeiten": 0.0,
+   "zustaende": 92.0
+  },
+  {
+   "modell": "I",
+   "name": "Eine Schlange, zwei Server, eine Bedienuhr je Server",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 100.0,
+   "zustaende": 100.0
+  },
+  {
+   "modell": "J",
+   "name": "Eine Station streng der Reihe nach, eine Bedienuhr je Klasse",
+   "rangfolgen": 24,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 100.0,
+   "zustaende": 100.0
+  },
+  {
+   "modell": "K",
+   "name": "Fahrzeugumlauf zwischen einem Kaikran und einem Blockkran",
+   "rangfolgen": 2,
+   "saetze": 200,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "zeiten": 0.0,
+   "zustaende": 0.0
+  },
+  {
+   "modell": "L",
+   "name": "Zwei Kaikräne, ein Blockkran, Rückfahrt zum Kaikran mit weniger Fahrzeugen",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 100.0,
+   "zustaende": 100.0
+  },
+  {
+   "modell": "M",
+   "name": "Montage aus zwei Vorstufen mit endlichen Puffern",
+   "rangfolgen": 6,
+   "saetze": 200,
+   "m_verletzt": false,
+   "c_verletzt": false,
+   "zeiten": 0.0,
+   "zustaende": 0.0
+  },
+  {
+   "modell": "N",
+   "name": "Lu-Kumar-Netz ohne Unterbrechen (vier Stufen, zwei Maschinen)",
+   "rangfolgen": 120,
+   "saetze": 200,
+   "m_verletzt": true,
+   "c_verletzt": true,
+   "zeiten": 99.5,
+   "zustaende": 99.5
+  }
+ ]
+}
