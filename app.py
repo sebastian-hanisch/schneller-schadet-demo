@@ -90,6 +90,17 @@ Weiter unten: **🚧 Wo die Annahmen enden**, der Ausklapper **⚠️ Annahmen, 
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/schneller-schadet-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Wird eine Arbeit beschleunigt, erwartet man, dass nichts später fertig wird. Im Durchschnitt kann das stimmen, im einzelnen Fall nicht unbedingt: Endet eine Arbeit früher, entscheidet der Kran früher, wen er als Nächsten nimmt, und ein Lkw, der kurz danach kommt, muss dann womöglich länger warten. Die Demo rechnet denselben Ablauf zweimal mit denselben Zufallszahlen, einmal mit kürzerer Arbeit, und vergleicht. „Keine Abfahrt später“ heißt dabei nicht „kein Lkw später“, und es kommt darauf an, ob eine gewürfelte Dauer am Lkw oder am Arbeitsschritt des Krans hängt. Alle Anlagenwerte sind angenommen; das Modell ist stark vereinfacht.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/schneller-schadet-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert der Vergleich", expanded=True):
     st.markdown(
         """
@@ -495,6 +506,24 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
     st.markdown(C.ANNAHMEN_MARKDOWN)
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/schneller-schadet-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind ein Uhrenmodell und die Zahlen $\omega$; die verkürzten Zahlen $\omega'$ sind einzeln höchstens so groß. Gesucht ist, ob ein Ereignis oder ein Auftrag mit $\omega'$ später kommt.
+
+| Symbol | Bedeutung |
+|---|---|
+| $s_0$, $E(s)$ | Startzustand; Menge der Uhren, die im Zustand $s$ laufen |
+| $\sigma$, $\varphi(s,\sigma)$ | Folge von Ereignissen; Zustand nach dieser Folge ab $s$ |
+| $N(\sigma)$, $N_\alpha(\sigma)$ | wie oft jede Ereignisart bzw. die Art $\alpha$ in $\sigma$ vorkommt |
+| $\omega_\alpha(n)$, $T_\alpha(n)$ | Dauer beim $n$-ten Stellen der Uhr $\alpha$; Zeitpunkt ihres $n$-ten Ablaufs |
+| $D_n$ | Zeitpunkt des $n$-ten Abgangs |
+| $A_{(n)}$, $\tau_n$ | $n$-kleinste Ankunftszeit; Dauer der $n$-ten Bedienung |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/schneller-schadet-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben sind ein Uhrenmodell (Zustände, Ereignisarten, aktive Uhren, eindeutiger Übergang $\varphi$) und die Zahlen $\omega$; die verkürzten
