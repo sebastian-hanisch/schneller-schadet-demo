@@ -595,12 +595,19 @@ Zahlen größer. Für einen bestimmten Container bei zwei Kaikränen gilt das ni
 
 **Literatur.**
 * Glasserman, P., Yao, D. D. (1992): Monotonicity in Generalized Semi-Markov Processes. *Mathematics of Operations Research* 17(1), 1–21.
-  **Gelesen:** Einleitung, Abschnitte 2 und 3 mit den Beispielen 3.6 bis 3.8, als Textauszug der Zeichenerkennung des gescannten Aufsatzes; Abschnitt 4
-  nur angelesen, die Abschnitte danach nicht.
+  **Gelesen:** Einleitung, Abschnitte 2 und 3 mit den Beispielen 3.6 bis 3.8 sowie die Abschnitte 8 und 9, als Textauszug der Zeichenerkennung des
+  gescannten Aufsatzes. Abschnitt 8 nennt für die Warteschlange mit einem Server, k Plätzen und Abweisen: Kürzere Bearbeitungen bei festen Ankünften
+  verzögern kein Ereignis (für A5 hier selbst hergeleitet). Abschnitt 9: Bei mehreren gleichen Servern an einer unbegrenzten Warteschlange
+  ist (M) mit einem Ereignis je Server verletzt; mit einem gemeinsamen Ereignis und mehreren Uhren, wobei die Zeit zum n-ten Auftrag gehört, gilt die
+  erweiterte Bedingung (MX), und kürzere Bearbeitungen verzögern keinen Abgang.
 * Kiefer, J., Wolfowitz, J. (1955): On the theory of queues with many servers. *Transactions of the American Mathematical Society* 78, 1–18.
-  **Nicht gelesen**, nur die Rekursion nach ihrer üblichen Darstellung benutzt.
-* Formeln von Cobham (Vorrang ohne Unterbrechen) und Erlang C: **nicht an einer Quelle nachgelesen**, als Lehrbuchformeln zur Prüfung benutzt.
-* Das Lu-Kumar-Netz ist nach Lu und Kumar benannt; die Originalarbeit ist **nicht gelesen**.
+  Die Rekursion ist hier nach Blanchet, Pei und Sigman, [arXiv:1512.07284](https://arxiv.org/abs/1512.07284), Abschnitt 2, Gleichung (1), übernommen
+  (dort mit Restarbeiten, hier mit Zeitpunkten des Freiwerdens geschrieben).
+* Erlang C: Zukerman, *Introduction to Queueing Theory and Stochastic Teletraffic Models*, [arXiv:1307.2968](https://arxiv.org/abs/1307.2968),
+  Abschnitt 9.2. Vorrang ohne Unterbrechen: ebd., Abschnitt 16.7; als Ergebnis von Cobham (1954) zitiert bei Oz, Shneer und Ziedins,
+  [arXiv:2003.14087](https://arxiv.org/abs/2003.14087), Gleichung (3).
+* Das Lu-Kumar-Netz (zwei Stationen, vier Klassen, Weg 1→2→2→1) nach Zhao, Gurvich und Hasenbein,
+  [arXiv:2303.17746](https://arxiv.org/abs/2303.17746), Abschnitt 3.3.
 """,  # lint-ok: dezimalpunkt (Nummern der Beispiele der Arbeit)
     )
 

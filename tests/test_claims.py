@@ -133,7 +133,8 @@ def test_haeufigkeiten_a5():
     assert zellen("A5", "station", "bedienung", "abgang") == [0, 0, 0]
     in_readme(f"in {drei(zellen('A5', 'station', 'bedienung', 'auftrag'))} % wird ein Lkw später fertig, und in "
               f"{drei(zellen('A5', 'station', 'bedienung', 'neu_abgewiesen'))} % wird ein vorher bedienter Lkw abgewiesen",
-              f"n-ter Abgang später in {drei(zellen('A5', 'station', 'ankunft', 'abgang'))} %")
+              f"n-ter Abgang später in {drei(zellen('A5', 'station', 'ankunft', 'abgang'))} %",
+              f"Die mittlere Durchlaufzeit der bedienten Lkw wird in {drei(zellen('A5', 'station', 'bedienung', 'durchlauf'))} % länger")
     for ziel in ("bedienung", "ankunft"):
         for groesse in ("abgang", "auftrag"):
             assert zellen("A5", "station", ziel, groesse, "anhalten") == [0, 0, 0]
@@ -421,7 +422,9 @@ def test_kurze_antwort_in_der_app():
 def test_literatur_mit_lesestufe():
     for text in (README, APP):
         assert "Gelesen:" in text and "Textauszug der Zeichenerkennung" in text and "ncht gelesen" not in text
-        assert re.search(r"Kiefer.{0,200}Nicht gelesen", " ".join(text.split()))
+        flach = " ".join(text.split())
+        assert re.search(r"Kiefer.{0,400}1512\.07284", flach)
+        assert "Nicht gelesen" not in flach and "nicht an einer Quelle" not in flach and "Originalarbeit ist **nicht gelesen**" not in flach
     assert "17(1), 1–21" in README and "17(1), 1–21" in APP
 
 
